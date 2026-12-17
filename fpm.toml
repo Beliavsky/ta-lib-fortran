@@ -1,0 +1,19 @@
+name = "ta-lib-fortran"
+version = "0.1.0"
+license = "MIT AND BSD-3-Clause"
+author = "ta-lib-fortran contributors"
+description = "Technical analysis of market data in modern Fortran: a translation of TA-Lib"
+keywords = ["technical-analysis", "finance", "indicators", "trading"]
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[library]
+source-dir = "src"
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
